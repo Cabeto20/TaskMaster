@@ -1,0 +1,5 @@
+{
+  "name": "TaskMaster AI",
+  "description": "A modern, persistent To-Do list application with CRUD operations, form validation, and Gemini AI-powered task breakdown suggestions.",
+  "requestFramePermissions": []
+}
